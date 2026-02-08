@@ -1,0 +1,27 @@
+# Object files
+*.o
+
+# Dependency files
+*.d
+
+# Executables
+app
+*.out
+*.exe
+
+# Static libraries
+*.a
+
+# Shared libraries
+*.so
+*.so.*
+*.dll
+*.dylib
+
+# Debug files
+*.gdb
+*.log
+
+# Build directories
+build/
+bin/
