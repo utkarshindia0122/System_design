@@ -25,3 +25,5 @@ app
 # Build directories
 build/
 bin/
+
+.DS_Store
